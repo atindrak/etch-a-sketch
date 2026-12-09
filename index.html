@@ -8,10 +8,32 @@
 </head>
 <body>
     <h1>Neo Sketcher</h1>
-    <div class="box_container">
-        <!-- <div class="column_box">
+    <div class="all">
+        <div class="controls">
+            <label for="myRange">Set the canvas size:</label>
+            <div class="sizeOfCanvas">
+                <input type="range" id="myRange" min="8" max="64" value="16">
+                <div class="value"></div>
+            </div>
+            <button class="set_canvas">Set Canvas</button>
 
-        </div> -->
+            <div class="color_controls">
+                <div class="chooseColor">
+                    <input type="text" class="color_name">
+                    <button class="chooseColorButton">Type Color</button>
+                </div>
+                <div class="clearColor">
+                    <button class="clearColorButton">Clear Canvas</button>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <div class="box_container">
+
+        </div>
     </div>
     <script src="javascript.js" defer></script>
 </body>
